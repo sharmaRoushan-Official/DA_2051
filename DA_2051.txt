@@ -1,0 +1,250 @@
+DA Topics
+-----------------------------
+DA-Analysis
+--------------
+Data Analysis is the process of collection, cleaning, organize, process and analyzing data to find useful information and make better decision.
+-------------------------------------------------------------------
+
+2. Real-Life Example
+
+
+Students		Marks
+Rahul			85
+Amit			65
+Priya			90
+Neha			75
+Ravi			55
+----------------------------------------------------
+* Who scored highest marks? Priya - 90
+* Who scored lowest marks? Ravi -55
+* What is the average score? (85+65+90+75+55)/5
+* How many student passed? All passed
+* Which student needs more improvement? - Ravi>Amit>Neha>Rahul>Priya
+---------------------------------------------------------------------------------------
+
+3. Start With these topics:
+1. Introduction of Data Analysis?
+2. Types of Data
+3. Data Analysis process
+	> Data Collection
+	> Cleaning
+	> Processing
+	> Analysis
+	> Visualization
+4. Tools for Data Analysis
+	> MS Excel
+	> NumPy - Numerical Python
+	> Pandas - Data Cleaning
+	> Matplotlib - Graph 
+	> SQL
+	> PowerBi
+5. Practical of DA [Project]
+-----------------------------------------------------------------
+
+> Types of Data Analysis
+----------------------------
+1. Descriptive - What Happened?
+2. Diagnostic - Why did it happen?
+3. Predictive -  What might happen?
+4. Prescriptive - What Should we do?
+--------------------------------------------------------------------------------------------
+
+1. What is data?
+2. Where do we generate in daily life?
+3. Why do companies collect customer data.
+4. How does Amazon recommend product?
+5. how does YouTube recommend video?
+-------------------------------------------------------------------------------------------------
+
+
+Topics:
+----------------
+Module 1:
+------------
+* What is Data?
+* What is Data analysis?
+* Types of Data?
+* Structured vs Unstructured
+* Qualitative vs Quantitative Data
+* Data Analysis vs Data Science
+* Data Analyst roles and Responsibility
+* Data analysis Life Cycle
+* Application of Data Analysis
+-------------------------------------------------
+2. Mathematics and Statistics
+------------------------------------
+1). Mean
+2). Median
+3). Mode
+4). Range
+5). Variance
+6). Standard Deviation
+7). Percentile and Quartile
+8). Interquartile Range (IQR)
+9). Probability
+10). Correlation Coefficient
+11). Skewness
+12). Kurtosis
+13). Hypothesis Testing
+14). Z-Test and T-Test
+15). P-value
+16). Confidence Interval
+---------------------------------------------
+3. Excel
+---------------------------------
+4. Python
+--------------
+5. NumPy - Numerical python
+------------------------------------
+* Introduction to NumPy
+* Creating of Array
+* 0D,1D,2D,3D, Multi-Dimensional array
+* Array Attribute
+* Array Indexing and Slicing
+* Reshape
+* Transpose
+* Expand Dimension
+* Flatten and Ravel
+* Squeeze
+* Broadcasting
+* Mathematical Operations 
+* Statistics 
+* Random sampling
+* Sorting and Searching
+-----------------------------------------
+> 6. Pandas
+--------------
+* Introduction of Pandas
+* Series and DataFrame
+* Creating DataFrame
+* Reading CSV and Excel files
+* DataFrame And Attributes
+* Indexing and Slicing
+* loc() and iloc()
+* Adding and Removing Columns
+* Handling Missing Values
+* Duplicate Data
+* Data Cleaning
+* Data Transformation
+* apply() and map()
+* groupby()
+* mearge()
+* join()
+* concat()
+* pivot_table()
+* Crosstab
+* sorting and Filtering
+* DateTime operations
+* Exporting Data
+--------------------------------------------------------------
+7. Data Visualization [matplotlib] [Seaborn]
+--------------------------
+* Introduction of Data visualization
+* Importance of Visualization
+* Matplotlib
+* Line Chart
+* Barchat
+* Histogram
+* PieChart
+* Scatter chat
+* Box Plot
+* Area Chat
+* Subplot
+* Seaborn
+* Heatmap
+* Pair Plot
+* Violin Plot
+* Count Plot
+* Distribution Plot
+* Correlation Heatmap
+------------------------------------------------------------------------------------------------
+
+8). SQL
+9). PowerBi
+10). Reverse Engineering.
+------------------------------------------------
+Q. What is Data?
+---------------------
+Data refers to raw facts, figure, observations, or information collected for Analysis.
+-------------------------------------------------------------------------------
+Q. Wat is Data analysis?
+
+Data analysis is the process of collection, cleaning, transformation, analyzing data to find useful information and make better decision.
+----------------------------------------------------------------------------
+
+3. Types of Data
+1. Numerical Data:
+	Discrete: Number of Students, Number of Employees 
+	Continues: Height, Weight, Temperature
+2. Categorical data:
+	> Nominal: Gender, City, Department
+	> Oridnal: High, Medium, Low
+-------------------------------------------------------
+4. Structured vs Unstructured Data
+	> Structured: Excel Sheets, SQL tables, CSV Files
+	> Unstructured: Images, Video, audio, PDF, document, social media posts
+--------------------------------------------
+5. Qualitative VS Quantitative Data
+---------------------------------
+Qualitative: - Qualitative data represents Description information that explains the characteristics, qualities, categories, or attributes of Something.
+It describe what type of or which category, rather than data and how much.
+
+Gender - Male, Female
+City - Pune, Mumbai, Delhi
+Departmet - HR,IT, Testing
+
+Types of Qualitative Data
+1). Nominal: Data that categories without any specific order.
+	Example: Gender
+	City
+	Blood Group
+	Department
+2). Ordinal: Data that has categories with meaningful order ranking.
+	> Customer Satisfaction- Poor, Average, Good
+	> Education level: School ,Graduage, Postgraduate
+	> Peformane: Low, Medium, High
+-------------------------------------------------------------------------------------------
+Quantitative Data
+---------------------------------------------------
+Quantitative Data represents numerical information that can be counted or measured. 
+
+It answers questions like: how many, how much, or how often
+---------------------------
+Age: 25
+Salary: 25000
+height: 6 feet
+Weight: 65 kg
+marks: 85
+number of Employees: 100
+-------------------------------------------------------
+Types of Quantitative Data
+1). Discrete Data: 
+	> Data can be counted
+	> Generally represented by whole numbers.
+	> Cannot have fractional values.
+	Example:
+	Number of Student: 50
+	Number of Employees: 100
+	numbers of cars:100
+	Number of laptops: 50
+2). Continuous: Data that can be measures
+	> Height- 5.8feet
+	> Weight- 65.6 kg
+	> Distance- 10.5 km
+	> Time- 2.5 hrs
+----------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
